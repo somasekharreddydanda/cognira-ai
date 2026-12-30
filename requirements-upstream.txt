@@ -1,0 +1,18 @@
+# Optional isolated virtualenv dependencies for direct upstream delegation.
+# WARNING: As of 2026-12-30, OpenKB HEAD (ff54396) pins pageindex==0.3.0.dev3
+# and openai==2.44.0 while PageIndex HEAD (75804be, 0.8.13) requires openai>=2.45.0.
+# Do NOT install both HEAD pins into the same environment.
+
+# Option A: OpenKB upstream stack (isolated venv)
+# openkb @ git+https://github.com/VectifyAI/OpenKB.git@ff54396e575ee6feb0113b631a34caa082b441cc
+
+# Option B: PageIndex upstream stack (isolated venv)
+# pageindex @ git+https://github.com/VectifyAI/PageIndex.git@75804be856f44098d955f677d2b6ac83e8a5a4dd
+
+# Optional enterprise connectors (install only when backing services exist)
+# psycopg[binary]>=3.2
+# pgvector>=0.3
+# neo4j>=5.24
+# redis>=5.1
+# langfuse>=2.50
+# sentence-transformers>=3.0

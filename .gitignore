@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Local runtime state & databases
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Generated uploads / temp / caches
+tmp/
+logs/
+*.log
+
+# Model weights
+models/
+*.bin
+*.safetensors
+*.gguf
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node (if added later)
+node_modules/
+
+# Keep benchmark outputs and synthetic corpus metadata tracked
+!benchmarks/*.json
+!benchmarks/*.csv
+!benchmarks/*.svg
+!datasets/eval_questions.json
+!datasets/corpus_manifest.json
