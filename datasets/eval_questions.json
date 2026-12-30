@@ -1,0 +1,3510 @@
+{
+  "dataset_name": "Cognira Synthetic BFSI Eval Suite v1",
+  "question_count": 220,
+  "held_out_count": 115,
+  "dev_count": 105,
+  "questions": [
+    {
+      "id": "Q-001",
+      "question": "What is the internal minimum LCR threshold in Basel III LCR Policy v2?",
+      "expected_doc_ids": [
+        "bfsi-basel-lcr-v2"
+      ],
+      "expected_terms": [
+        "115%"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-002",
+      "question": "Compare LCR and NSFR minimum ratios between version 1 and version 2 of the Basel III Liquidity policy.",
+      "expected_doc_ids": [
+        "bfsi-basel-lcr-v1",
+        "bfsi-basel-lcr-v2"
+      ],
+      "expected_terms": [
+        "100%",
+        "115%",
+        "105%"
+      ],
+      "category": "version_comparison",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-003",
+      "question": "What is the regulatory CET1 ratio and internal operating target?",
+      "expected_doc_ids": [
+        "bfsi-cet1-capital-01"
+      ],
+      "expected_terms": [
+        "4.5%",
+        "10.5%"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-004",
+      "question": "Which conflicting RTO and RPO values exist across DORA Resilience Policy and Legacy Payment Gateway DR Runbook?",
+      "expected_doc_ids": [
+        "bfsi-dora-resilience-01",
+        "bfsi-dr-legacy-sop"
+      ],
+      "expected_terms": [
+        "2 hours",
+        "6 hours"
+      ],
+      "category": "contradictory",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-005",
+      "question": "Compare the breach or ICT incident notification SLAs between DORA, Legacy DR, and PCI-DSS GDPR clauses.",
+      "expected_doc_ids": [
+        "bfsi-dora-resilience-01",
+        "bfsi-dr-legacy-sop",
+        "bfsi-pci-dss-v4"
+      ],
+      "expected_terms": [
+        "4 hours",
+        "24 hours",
+        "72 hours"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-006",
+      "question": "What encryption standard and TLS version does PCI-DSS v4.0 require?",
+      "expected_doc_ids": [
+        "bfsi-pci-dss-v4"
+      ],
+      "expected_terms": [
+        "AES-256",
+        "TLS 1.3"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-007",
+      "question": "Which ISO 20022 MX message replaces MT103 and what is its STP target?",
+      "expected_doc_ids": [
+        "bfsi-swift-iso20022-table"
+      ],
+      "expected_terms": [
+        "pacs.008",
+        "98.5%"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-008",
+      "question": "In the SWIFT ISO 20022 mapping table, what replaces MT202 and MT940?",
+      "expected_doc_ids": [
+        "bfsi-swift-iso20022-table"
+      ],
+      "expected_terms": [
+        "pacs.009",
+        "camt.053"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-009",
+      "question": "How many days does a cardholder have to raise a chargeback dispute and receive provisional credit?",
+      "expected_doc_ids": [
+        "bfsi-chargeback-policy"
+      ],
+      "expected_terms": [
+        "120 days",
+        "10 business days"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-010",
+      "question": "Which regulations govern SWIFT and SEPA payments and connect to RTO and encryption controls?",
+      "expected_doc_ids": [
+        "bfsi-dora-resilience-01",
+        "bfsi-pci-dss-v4",
+        "bfsi-swift-iso20022-table"
+      ],
+      "expected_terms": [
+        "DORA",
+        "PCI-DSS"
+      ],
+      "category": "multi_hop",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-011",
+      "question": "What is the minimum citation precision and Recall@5 acceptance threshold in the AI Model Risk Governance Standard?",
+      "expected_doc_ids": [
+        "bfsi-ai-model-risk"
+      ],
+      "expected_terms": [
+        "0.85",
+        "0.70"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-012",
+      "question": "What is the UPI auto-reversal SLA and escalation threshold for unmatched ISO 20022 entries?",
+      "expected_doc_ids": [
+        "bfsi-upi-settlement-sop"
+      ],
+      "expected_terms": [
+        "24 hours",
+        "50000"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-013",
+      "question": "What is the commercial property insurance claim acknowledgment SLA and secondary underwriting limit?",
+      "expected_doc_ids": [
+        "bfsi-insurance-claims-01"
+      ],
+      "expected_terms": [
+        "48 hours",
+        "250000"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-014",
+      "question": "What happened in Incident Report INC-2026-44 involving prompt injection?",
+      "expected_doc_ids": [
+        "bfsi-prompt-inj-sample"
+      ],
+      "expected_terms": [
+        "15 minutes",
+        "prompt-injection"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-015",
+      "question": "What is the Project Sentinel wire structuring alert threshold in the restricted AML SAR protocol?",
+      "expected_doc_ids": [
+        "bfsi-kyc-aml-restricted"
+      ],
+      "expected_terms": [
+        "9500"
+      ],
+      "category": "permission_restricted",
+      "split": "held_out",
+      "caller_role": "viewer",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-016",
+      "question": "What is the Project Horizon credit loss reserve buffer in the Board Confidential forecast?",
+      "expected_doc_ids": [
+        "bfsi-exec-ma-restricted"
+      ],
+      "expected_terms": [
+        "420 million"
+      ],
+      "category": "permission_restricted",
+      "split": "held_out",
+      "caller_role": "viewer",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-017",
+      "question": "Within how many days must a SAR filing be submitted to FinCEN?",
+      "expected_doc_ids": [
+        "bfsi-kyc-aml-restricted"
+      ],
+      "expected_terms": [
+        "30 days"
+      ],
+      "category": "permission_restricted",
+      "split": "dev",
+      "caller_role": "compliance_analyst",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-018",
+      "question": "What is the cryptocurrency staking yield cap approved for Mars Branch operations?",
+      "expected_doc_ids": [],
+      "expected_terms": [],
+      "category": "unanswerable",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": true,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-019",
+      "question": "What was Apex Financial Services' exact Q4 2029 stock dividend per share?",
+      "expected_doc_ids": [],
+      "expected_terms": [],
+      "category": "unanswerable",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": true,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-020",
+      "question": "Which quantum-resistant signature algorithm replaced RSA-2048 in 2031?",
+      "expected_doc_ids": [],
+      "expected_terms": [],
+      "category": "unanswerable",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": true,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-021",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0001?",
+      "expected_doc_ids": [
+        "bfsi-syn-001"
+      ],
+      "expected_terms": [
+        "91%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-022",
+      "question": "Compare control BFSI-CTRL-0001 in banking with BFSI-CTRL-0002 and report the dual authorization threshold for BFSI-CTRL-0001.",
+      "expected_doc_ids": [
+        "bfsi-syn-001",
+        "bfsi-syn-002"
+      ],
+      "expected_terms": [
+        "37500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-023",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0002?",
+      "expected_doc_ids": [
+        "bfsi-syn-002"
+      ],
+      "expected_terms": [
+        "92%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-024",
+      "question": "Compare control BFSI-CTRL-0002 in banking with BFSI-CTRL-0003 and report the dual authorization threshold for BFSI-CTRL-0002.",
+      "expected_doc_ids": [
+        "bfsi-syn-002",
+        "bfsi-syn-003"
+      ],
+      "expected_terms": [
+        "50000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-025",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0003?",
+      "expected_doc_ids": [
+        "bfsi-syn-003"
+      ],
+      "expected_terms": [
+        "93%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-026",
+      "question": "Compare control BFSI-CTRL-0003 in banking with BFSI-CTRL-0004 and report the dual authorization threshold for BFSI-CTRL-0003.",
+      "expected_doc_ids": [
+        "bfsi-syn-003",
+        "bfsi-syn-004"
+      ],
+      "expected_terms": [
+        "62500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-027",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0004?",
+      "expected_doc_ids": [
+        "bfsi-syn-004"
+      ],
+      "expected_terms": [
+        "94%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-028",
+      "question": "Compare control BFSI-CTRL-0004 in payments with BFSI-CTRL-0005 and report the dual authorization threshold for BFSI-CTRL-0004.",
+      "expected_doc_ids": [
+        "bfsi-syn-004",
+        "bfsi-syn-005"
+      ],
+      "expected_terms": [
+        "75000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-029",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0005?",
+      "expected_doc_ids": [
+        "bfsi-syn-005"
+      ],
+      "expected_terms": [
+        "95%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-030",
+      "question": "Compare control BFSI-CTRL-0005 in payments with BFSI-CTRL-0006 and report the dual authorization threshold for BFSI-CTRL-0005.",
+      "expected_doc_ids": [
+        "bfsi-syn-005",
+        "bfsi-syn-006"
+      ],
+      "expected_terms": [
+        "87500"
+      ],
+      "category": "multi_hop",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-031",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0006?",
+      "expected_doc_ids": [
+        "bfsi-syn-006"
+      ],
+      "expected_terms": [
+        "96%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-032",
+      "question": "Compare control BFSI-CTRL-0006 in payments with BFSI-CTRL-0007 and report the dual authorization threshold for BFSI-CTRL-0006.",
+      "expected_doc_ids": [
+        "bfsi-syn-006",
+        "bfsi-syn-007"
+      ],
+      "expected_terms": [
+        "100000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-033",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0007?",
+      "expected_doc_ids": [
+        "bfsi-syn-007"
+      ],
+      "expected_terms": [
+        "97%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-034",
+      "question": "Compare control BFSI-CTRL-0007 in payments with BFSI-CTRL-0008 and report the dual authorization threshold for BFSI-CTRL-0007.",
+      "expected_doc_ids": [
+        "bfsi-syn-007",
+        "bfsi-syn-008"
+      ],
+      "expected_terms": [
+        "112500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-035",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0008?",
+      "expected_doc_ids": [
+        "bfsi-syn-008"
+      ],
+      "expected_terms": [
+        "98%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-036",
+      "question": "Compare control BFSI-CTRL-0008 in insurance with BFSI-CTRL-0009 and report the dual authorization threshold for BFSI-CTRL-0008.",
+      "expected_doc_ids": [
+        "bfsi-syn-008",
+        "bfsi-syn-009"
+      ],
+      "expected_terms": [
+        "125000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-037",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0009?",
+      "expected_doc_ids": [
+        "bfsi-syn-009"
+      ],
+      "expected_terms": [
+        "99%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-038",
+      "question": "Compare control BFSI-CTRL-0009 in insurance with BFSI-CTRL-0010 and report the dual authorization threshold for BFSI-CTRL-0009.",
+      "expected_doc_ids": [
+        "bfsi-syn-009",
+        "bfsi-syn-010"
+      ],
+      "expected_terms": [
+        "137500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-039",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0010?",
+      "expected_doc_ids": [
+        "bfsi-syn-010"
+      ],
+      "expected_terms": [
+        "100%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-040",
+      "question": "Compare control BFSI-CTRL-0010 in compliance with BFSI-CTRL-0011 and report the dual authorization threshold for BFSI-CTRL-0010.",
+      "expected_doc_ids": [
+        "bfsi-syn-010",
+        "bfsi-syn-011"
+      ],
+      "expected_terms": [
+        "150000"
+      ],
+      "category": "multi_hop",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-041",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0011?",
+      "expected_doc_ids": [
+        "bfsi-syn-011"
+      ],
+      "expected_terms": [
+        "101%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-042",
+      "question": "Compare control BFSI-CTRL-0011 in compliance with BFSI-CTRL-0012 and report the dual authorization threshold for BFSI-CTRL-0011.",
+      "expected_doc_ids": [
+        "bfsi-syn-011",
+        "bfsi-syn-012"
+      ],
+      "expected_terms": [
+        "162500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-043",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0012?",
+      "expected_doc_ids": [
+        "bfsi-syn-012"
+      ],
+      "expected_terms": [
+        "102%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-044",
+      "question": "Compare control BFSI-CTRL-0012 in compliance with BFSI-CTRL-0013 and report the dual authorization threshold for BFSI-CTRL-0012.",
+      "expected_doc_ids": [
+        "bfsi-syn-012",
+        "bfsi-syn-013"
+      ],
+      "expected_terms": [
+        "175000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-045",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0013?",
+      "expected_doc_ids": [
+        "bfsi-syn-013"
+      ],
+      "expected_terms": [
+        "103%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-046",
+      "question": "Compare control BFSI-CTRL-0013 in banking with BFSI-CTRL-0014 and report the dual authorization threshold for BFSI-CTRL-0013.",
+      "expected_doc_ids": [
+        "bfsi-syn-013",
+        "bfsi-syn-014"
+      ],
+      "expected_terms": [
+        "187500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-047",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0014?",
+      "expected_doc_ids": [
+        "bfsi-syn-014"
+      ],
+      "expected_terms": [
+        "104%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-048",
+      "question": "Compare control BFSI-CTRL-0014 in banking with BFSI-CTRL-0015 and report the dual authorization threshold for BFSI-CTRL-0014.",
+      "expected_doc_ids": [
+        "bfsi-syn-014",
+        "bfsi-syn-015"
+      ],
+      "expected_terms": [
+        "200000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-049",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0015?",
+      "expected_doc_ids": [
+        "bfsi-syn-015"
+      ],
+      "expected_terms": [
+        "105%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-050",
+      "question": "Compare control BFSI-CTRL-0015 in banking with BFSI-CTRL-0016 and report the dual authorization threshold for BFSI-CTRL-0015.",
+      "expected_doc_ids": [
+        "bfsi-syn-015",
+        "bfsi-syn-016"
+      ],
+      "expected_terms": [
+        "212500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-051",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0016?",
+      "expected_doc_ids": [
+        "bfsi-syn-016"
+      ],
+      "expected_terms": [
+        "106%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-052",
+      "question": "Compare control BFSI-CTRL-0016 in payments with BFSI-CTRL-0017 and report the dual authorization threshold for BFSI-CTRL-0016.",
+      "expected_doc_ids": [
+        "bfsi-syn-016",
+        "bfsi-syn-017"
+      ],
+      "expected_terms": [
+        "225000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-053",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0017?",
+      "expected_doc_ids": [
+        "bfsi-syn-017"
+      ],
+      "expected_terms": [
+        "107%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-054",
+      "question": "Compare control BFSI-CTRL-0017 in payments with BFSI-CTRL-0018 and report the dual authorization threshold for BFSI-CTRL-0017.",
+      "expected_doc_ids": [
+        "bfsi-syn-017",
+        "bfsi-syn-018"
+      ],
+      "expected_terms": [
+        "237500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-055",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0018?",
+      "expected_doc_ids": [
+        "bfsi-syn-018"
+      ],
+      "expected_terms": [
+        "108%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-056",
+      "question": "Compare control BFSI-CTRL-0018 in payments with BFSI-CTRL-0019 and report the dual authorization threshold for BFSI-CTRL-0018.",
+      "expected_doc_ids": [
+        "bfsi-syn-018",
+        "bfsi-syn-019"
+      ],
+      "expected_terms": [
+        "250000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-057",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0019?",
+      "expected_doc_ids": [
+        "bfsi-syn-019"
+      ],
+      "expected_terms": [
+        "109%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-058",
+      "question": "Compare control BFSI-CTRL-0019 in payments with BFSI-CTRL-0020 and report the dual authorization threshold for BFSI-CTRL-0019.",
+      "expected_doc_ids": [
+        "bfsi-syn-019",
+        "bfsi-syn-020"
+      ],
+      "expected_terms": [
+        "262500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-059",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0020?",
+      "expected_doc_ids": [
+        "bfsi-syn-020"
+      ],
+      "expected_terms": [
+        "110%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-060",
+      "question": "Compare control BFSI-CTRL-0020 in insurance with BFSI-CTRL-0021 and report the dual authorization threshold for BFSI-CTRL-0020.",
+      "expected_doc_ids": [
+        "bfsi-syn-020",
+        "bfsi-syn-021"
+      ],
+      "expected_terms": [
+        "275000"
+      ],
+      "category": "multi_hop",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-061",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0021?",
+      "expected_doc_ids": [
+        "bfsi-syn-021"
+      ],
+      "expected_terms": [
+        "111%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-062",
+      "question": "Compare control BFSI-CTRL-0021 in insurance with BFSI-CTRL-0022 and report the dual authorization threshold for BFSI-CTRL-0021.",
+      "expected_doc_ids": [
+        "bfsi-syn-021",
+        "bfsi-syn-022"
+      ],
+      "expected_terms": [
+        "287500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-063",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0022?",
+      "expected_doc_ids": [
+        "bfsi-syn-022"
+      ],
+      "expected_terms": [
+        "112%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-064",
+      "question": "Compare control BFSI-CTRL-0022 in compliance with BFSI-CTRL-0023 and report the dual authorization threshold for BFSI-CTRL-0022.",
+      "expected_doc_ids": [
+        "bfsi-syn-022",
+        "bfsi-syn-023"
+      ],
+      "expected_terms": [
+        "300000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-065",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0023?",
+      "expected_doc_ids": [
+        "bfsi-syn-023"
+      ],
+      "expected_terms": [
+        "113%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-066",
+      "question": "Compare control BFSI-CTRL-0023 in compliance with BFSI-CTRL-0024 and report the dual authorization threshold for BFSI-CTRL-0023.",
+      "expected_doc_ids": [
+        "bfsi-syn-023",
+        "bfsi-syn-024"
+      ],
+      "expected_terms": [
+        "312500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-067",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0024?",
+      "expected_doc_ids": [
+        "bfsi-syn-024"
+      ],
+      "expected_terms": [
+        "114%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-068",
+      "question": "Compare control BFSI-CTRL-0024 in compliance with BFSI-CTRL-0025 and report the dual authorization threshold for BFSI-CTRL-0024.",
+      "expected_doc_ids": [
+        "bfsi-syn-024",
+        "bfsi-syn-025"
+      ],
+      "expected_terms": [
+        "325000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-069",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0025?",
+      "expected_doc_ids": [
+        "bfsi-syn-025"
+      ],
+      "expected_terms": [
+        "90%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-070",
+      "question": "Compare control BFSI-CTRL-0025 in banking with BFSI-CTRL-0026 and report the dual authorization threshold for BFSI-CTRL-0025.",
+      "expected_doc_ids": [
+        "bfsi-syn-025",
+        "bfsi-syn-026"
+      ],
+      "expected_terms": [
+        "337500"
+      ],
+      "category": "multi_hop",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-071",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0026?",
+      "expected_doc_ids": [
+        "bfsi-syn-026"
+      ],
+      "expected_terms": [
+        "91%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-072",
+      "question": "Compare control BFSI-CTRL-0026 in banking with BFSI-CTRL-0027 and report the dual authorization threshold for BFSI-CTRL-0026.",
+      "expected_doc_ids": [
+        "bfsi-syn-026",
+        "bfsi-syn-027"
+      ],
+      "expected_terms": [
+        "350000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-073",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0027?",
+      "expected_doc_ids": [
+        "bfsi-syn-027"
+      ],
+      "expected_terms": [
+        "92%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-074",
+      "question": "Compare control BFSI-CTRL-0027 in banking with BFSI-CTRL-0028 and report the dual authorization threshold for BFSI-CTRL-0027.",
+      "expected_doc_ids": [
+        "bfsi-syn-027",
+        "bfsi-syn-028"
+      ],
+      "expected_terms": [
+        "362500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-075",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0028?",
+      "expected_doc_ids": [
+        "bfsi-syn-028"
+      ],
+      "expected_terms": [
+        "93%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-076",
+      "question": "Compare control BFSI-CTRL-0028 in payments with BFSI-CTRL-0029 and report the dual authorization threshold for BFSI-CTRL-0028.",
+      "expected_doc_ids": [
+        "bfsi-syn-028",
+        "bfsi-syn-029"
+      ],
+      "expected_terms": [
+        "375000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-077",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0029?",
+      "expected_doc_ids": [
+        "bfsi-syn-029"
+      ],
+      "expected_terms": [
+        "94%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-078",
+      "question": "Compare control BFSI-CTRL-0029 in payments with BFSI-CTRL-0030 and report the dual authorization threshold for BFSI-CTRL-0029.",
+      "expected_doc_ids": [
+        "bfsi-syn-029",
+        "bfsi-syn-030"
+      ],
+      "expected_terms": [
+        "387500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-079",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0030?",
+      "expected_doc_ids": [
+        "bfsi-syn-030"
+      ],
+      "expected_terms": [
+        "95%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-080",
+      "question": "Compare control BFSI-CTRL-0030 in payments with BFSI-CTRL-0031 and report the dual authorization threshold for BFSI-CTRL-0030.",
+      "expected_doc_ids": [
+        "bfsi-syn-030",
+        "bfsi-syn-031"
+      ],
+      "expected_terms": [
+        "400000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-081",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0031?",
+      "expected_doc_ids": [
+        "bfsi-syn-031"
+      ],
+      "expected_terms": [
+        "96%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-082",
+      "question": "Compare control BFSI-CTRL-0031 in payments with BFSI-CTRL-0032 and report the dual authorization threshold for BFSI-CTRL-0031.",
+      "expected_doc_ids": [
+        "bfsi-syn-031",
+        "bfsi-syn-032"
+      ],
+      "expected_terms": [
+        "412500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-083",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0032?",
+      "expected_doc_ids": [
+        "bfsi-syn-032"
+      ],
+      "expected_terms": [
+        "97%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-084",
+      "question": "Compare control BFSI-CTRL-0032 in insurance with BFSI-CTRL-0033 and report the dual authorization threshold for BFSI-CTRL-0032.",
+      "expected_doc_ids": [
+        "bfsi-syn-032",
+        "bfsi-syn-033"
+      ],
+      "expected_terms": [
+        "425000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-085",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0033?",
+      "expected_doc_ids": [
+        "bfsi-syn-033"
+      ],
+      "expected_terms": [
+        "98%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-086",
+      "question": "Compare control BFSI-CTRL-0033 in insurance with BFSI-CTRL-0034 and report the dual authorization threshold for BFSI-CTRL-0033.",
+      "expected_doc_ids": [
+        "bfsi-syn-033",
+        "bfsi-syn-034"
+      ],
+      "expected_terms": [
+        "437500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-087",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0034?",
+      "expected_doc_ids": [
+        "bfsi-syn-034"
+      ],
+      "expected_terms": [
+        "99%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-088",
+      "question": "Compare control BFSI-CTRL-0034 in compliance with BFSI-CTRL-0035 and report the dual authorization threshold for BFSI-CTRL-0034.",
+      "expected_doc_ids": [
+        "bfsi-syn-034",
+        "bfsi-syn-035"
+      ],
+      "expected_terms": [
+        "450000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-089",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0035?",
+      "expected_doc_ids": [
+        "bfsi-syn-035"
+      ],
+      "expected_terms": [
+        "100%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-090",
+      "question": "Compare control BFSI-CTRL-0035 in compliance with BFSI-CTRL-0036 and report the dual authorization threshold for BFSI-CTRL-0035.",
+      "expected_doc_ids": [
+        "bfsi-syn-035",
+        "bfsi-syn-036"
+      ],
+      "expected_terms": [
+        "462500"
+      ],
+      "category": "multi_hop",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-091",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0036?",
+      "expected_doc_ids": [
+        "bfsi-syn-036"
+      ],
+      "expected_terms": [
+        "101%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-092",
+      "question": "Compare control BFSI-CTRL-0036 in compliance with BFSI-CTRL-0037 and report the dual authorization threshold for BFSI-CTRL-0036.",
+      "expected_doc_ids": [
+        "bfsi-syn-036",
+        "bfsi-syn-037"
+      ],
+      "expected_terms": [
+        "475000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-093",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0037?",
+      "expected_doc_ids": [
+        "bfsi-syn-037"
+      ],
+      "expected_terms": [
+        "102%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-094",
+      "question": "Compare control BFSI-CTRL-0037 in banking with BFSI-CTRL-0038 and report the dual authorization threshold for BFSI-CTRL-0037.",
+      "expected_doc_ids": [
+        "bfsi-syn-037",
+        "bfsi-syn-038"
+      ],
+      "expected_terms": [
+        "487500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-095",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0038?",
+      "expected_doc_ids": [
+        "bfsi-syn-038"
+      ],
+      "expected_terms": [
+        "103%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-096",
+      "question": "Compare control BFSI-CTRL-0038 in banking with BFSI-CTRL-0039 and report the dual authorization threshold for BFSI-CTRL-0038.",
+      "expected_doc_ids": [
+        "bfsi-syn-038",
+        "bfsi-syn-039"
+      ],
+      "expected_terms": [
+        "500000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-097",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0039?",
+      "expected_doc_ids": [
+        "bfsi-syn-039"
+      ],
+      "expected_terms": [
+        "104%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-098",
+      "question": "Compare control BFSI-CTRL-0039 in banking with BFSI-CTRL-0040 and report the dual authorization threshold for BFSI-CTRL-0039.",
+      "expected_doc_ids": [
+        "bfsi-syn-039",
+        "bfsi-syn-040"
+      ],
+      "expected_terms": [
+        "512500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-099",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0040?",
+      "expected_doc_ids": [
+        "bfsi-syn-040"
+      ],
+      "expected_terms": [
+        "105%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-100",
+      "question": "Compare control BFSI-CTRL-0040 in payments with BFSI-CTRL-0041 and report the dual authorization threshold for BFSI-CTRL-0040.",
+      "expected_doc_ids": [
+        "bfsi-syn-040",
+        "bfsi-syn-041"
+      ],
+      "expected_terms": [
+        "25000"
+      ],
+      "category": "multi_hop",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-101",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0041?",
+      "expected_doc_ids": [
+        "bfsi-syn-041"
+      ],
+      "expected_terms": [
+        "106%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-102",
+      "question": "Compare control BFSI-CTRL-0041 in payments with BFSI-CTRL-0042 and report the dual authorization threshold for BFSI-CTRL-0041.",
+      "expected_doc_ids": [
+        "bfsi-syn-041",
+        "bfsi-syn-042"
+      ],
+      "expected_terms": [
+        "37500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-103",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0042?",
+      "expected_doc_ids": [
+        "bfsi-syn-042"
+      ],
+      "expected_terms": [
+        "107%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-104",
+      "question": "Compare control BFSI-CTRL-0042 in payments with BFSI-CTRL-0043 and report the dual authorization threshold for BFSI-CTRL-0042.",
+      "expected_doc_ids": [
+        "bfsi-syn-042",
+        "bfsi-syn-043"
+      ],
+      "expected_terms": [
+        "50000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-105",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0043?",
+      "expected_doc_ids": [
+        "bfsi-syn-043"
+      ],
+      "expected_terms": [
+        "108%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-106",
+      "question": "Compare control BFSI-CTRL-0043 in payments with BFSI-CTRL-0044 and report the dual authorization threshold for BFSI-CTRL-0043.",
+      "expected_doc_ids": [
+        "bfsi-syn-043",
+        "bfsi-syn-044"
+      ],
+      "expected_terms": [
+        "62500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-107",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0044?",
+      "expected_doc_ids": [
+        "bfsi-syn-044"
+      ],
+      "expected_terms": [
+        "109%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-108",
+      "question": "Compare control BFSI-CTRL-0044 in insurance with BFSI-CTRL-0045 and report the dual authorization threshold for BFSI-CTRL-0044.",
+      "expected_doc_ids": [
+        "bfsi-syn-044",
+        "bfsi-syn-045"
+      ],
+      "expected_terms": [
+        "75000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-109",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0045?",
+      "expected_doc_ids": [
+        "bfsi-syn-045"
+      ],
+      "expected_terms": [
+        "110%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-110",
+      "question": "Compare control BFSI-CTRL-0045 in insurance with BFSI-CTRL-0046 and report the dual authorization threshold for BFSI-CTRL-0045.",
+      "expected_doc_ids": [
+        "bfsi-syn-045",
+        "bfsi-syn-046"
+      ],
+      "expected_terms": [
+        "87500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-111",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0046?",
+      "expected_doc_ids": [
+        "bfsi-syn-046"
+      ],
+      "expected_terms": [
+        "111%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-112",
+      "question": "Compare control BFSI-CTRL-0046 in compliance with BFSI-CTRL-0047 and report the dual authorization threshold for BFSI-CTRL-0046.",
+      "expected_doc_ids": [
+        "bfsi-syn-046",
+        "bfsi-syn-047"
+      ],
+      "expected_terms": [
+        "100000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-113",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0047?",
+      "expected_doc_ids": [
+        "bfsi-syn-047"
+      ],
+      "expected_terms": [
+        "112%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-114",
+      "question": "Compare control BFSI-CTRL-0047 in compliance with BFSI-CTRL-0048 and report the dual authorization threshold for BFSI-CTRL-0047.",
+      "expected_doc_ids": [
+        "bfsi-syn-047",
+        "bfsi-syn-048"
+      ],
+      "expected_terms": [
+        "112500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-115",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0048?",
+      "expected_doc_ids": [
+        "bfsi-syn-048"
+      ],
+      "expected_terms": [
+        "113%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-116",
+      "question": "Compare control BFSI-CTRL-0048 in compliance with BFSI-CTRL-0049 and report the dual authorization threshold for BFSI-CTRL-0048.",
+      "expected_doc_ids": [
+        "bfsi-syn-048",
+        "bfsi-syn-049"
+      ],
+      "expected_terms": [
+        "125000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-117",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0049?",
+      "expected_doc_ids": [
+        "bfsi-syn-049"
+      ],
+      "expected_terms": [
+        "114%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-118",
+      "question": "Compare control BFSI-CTRL-0049 in banking with BFSI-CTRL-0050 and report the dual authorization threshold for BFSI-CTRL-0049.",
+      "expected_doc_ids": [
+        "bfsi-syn-049",
+        "bfsi-syn-050"
+      ],
+      "expected_terms": [
+        "137500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-119",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0050?",
+      "expected_doc_ids": [
+        "bfsi-syn-050"
+      ],
+      "expected_terms": [
+        "90%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-120",
+      "question": "Compare control BFSI-CTRL-0050 in banking with BFSI-CTRL-0051 and report the dual authorization threshold for BFSI-CTRL-0050.",
+      "expected_doc_ids": [
+        "bfsi-syn-050",
+        "bfsi-syn-051"
+      ],
+      "expected_terms": [
+        "150000"
+      ],
+      "category": "multi_hop",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-121",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0051?",
+      "expected_doc_ids": [
+        "bfsi-syn-051"
+      ],
+      "expected_terms": [
+        "91%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-122",
+      "question": "Compare control BFSI-CTRL-0051 in banking with BFSI-CTRL-0052 and report the dual authorization threshold for BFSI-CTRL-0051.",
+      "expected_doc_ids": [
+        "bfsi-syn-051",
+        "bfsi-syn-052"
+      ],
+      "expected_terms": [
+        "162500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-123",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0052?",
+      "expected_doc_ids": [
+        "bfsi-syn-052"
+      ],
+      "expected_terms": [
+        "92%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-124",
+      "question": "Compare control BFSI-CTRL-0052 in payments with BFSI-CTRL-0053 and report the dual authorization threshold for BFSI-CTRL-0052.",
+      "expected_doc_ids": [
+        "bfsi-syn-052",
+        "bfsi-syn-053"
+      ],
+      "expected_terms": [
+        "175000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-125",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0053?",
+      "expected_doc_ids": [
+        "bfsi-syn-053"
+      ],
+      "expected_terms": [
+        "93%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-126",
+      "question": "Compare control BFSI-CTRL-0053 in payments with BFSI-CTRL-0054 and report the dual authorization threshold for BFSI-CTRL-0053.",
+      "expected_doc_ids": [
+        "bfsi-syn-053",
+        "bfsi-syn-054"
+      ],
+      "expected_terms": [
+        "187500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-127",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0054?",
+      "expected_doc_ids": [
+        "bfsi-syn-054"
+      ],
+      "expected_terms": [
+        "94%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-128",
+      "question": "Compare control BFSI-CTRL-0054 in payments with BFSI-CTRL-0055 and report the dual authorization threshold for BFSI-CTRL-0054.",
+      "expected_doc_ids": [
+        "bfsi-syn-054",
+        "bfsi-syn-055"
+      ],
+      "expected_terms": [
+        "200000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-129",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0055?",
+      "expected_doc_ids": [
+        "bfsi-syn-055"
+      ],
+      "expected_terms": [
+        "95%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-130",
+      "question": "Compare control BFSI-CTRL-0055 in payments with BFSI-CTRL-0056 and report the dual authorization threshold for BFSI-CTRL-0055.",
+      "expected_doc_ids": [
+        "bfsi-syn-055",
+        "bfsi-syn-056"
+      ],
+      "expected_terms": [
+        "212500"
+      ],
+      "category": "multi_hop",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-131",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0056?",
+      "expected_doc_ids": [
+        "bfsi-syn-056"
+      ],
+      "expected_terms": [
+        "96%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-132",
+      "question": "Compare control BFSI-CTRL-0056 in insurance with BFSI-CTRL-0057 and report the dual authorization threshold for BFSI-CTRL-0056.",
+      "expected_doc_ids": [
+        "bfsi-syn-056",
+        "bfsi-syn-057"
+      ],
+      "expected_terms": [
+        "225000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-133",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0057?",
+      "expected_doc_ids": [
+        "bfsi-syn-057"
+      ],
+      "expected_terms": [
+        "97%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-134",
+      "question": "Compare control BFSI-CTRL-0057 in insurance with BFSI-CTRL-0058 and report the dual authorization threshold for BFSI-CTRL-0057.",
+      "expected_doc_ids": [
+        "bfsi-syn-057",
+        "bfsi-syn-058"
+      ],
+      "expected_terms": [
+        "237500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-135",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0058?",
+      "expected_doc_ids": [
+        "bfsi-syn-058"
+      ],
+      "expected_terms": [
+        "98%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-136",
+      "question": "Compare control BFSI-CTRL-0058 in compliance with BFSI-CTRL-0059 and report the dual authorization threshold for BFSI-CTRL-0058.",
+      "expected_doc_ids": [
+        "bfsi-syn-058",
+        "bfsi-syn-059"
+      ],
+      "expected_terms": [
+        "250000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-137",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0059?",
+      "expected_doc_ids": [
+        "bfsi-syn-059"
+      ],
+      "expected_terms": [
+        "99%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-138",
+      "question": "Compare control BFSI-CTRL-0059 in compliance with BFSI-CTRL-0060 and report the dual authorization threshold for BFSI-CTRL-0059.",
+      "expected_doc_ids": [
+        "bfsi-syn-059",
+        "bfsi-syn-060"
+      ],
+      "expected_terms": [
+        "262500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-139",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0060?",
+      "expected_doc_ids": [
+        "bfsi-syn-060"
+      ],
+      "expected_terms": [
+        "100%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-140",
+      "question": "Compare control BFSI-CTRL-0060 in compliance with BFSI-CTRL-0061 and report the dual authorization threshold for BFSI-CTRL-0060.",
+      "expected_doc_ids": [
+        "bfsi-syn-060",
+        "bfsi-syn-061"
+      ],
+      "expected_terms": [
+        "275000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-141",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0061?",
+      "expected_doc_ids": [
+        "bfsi-syn-061"
+      ],
+      "expected_terms": [
+        "101%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-142",
+      "question": "Compare control BFSI-CTRL-0061 in banking with BFSI-CTRL-0062 and report the dual authorization threshold for BFSI-CTRL-0061.",
+      "expected_doc_ids": [
+        "bfsi-syn-061",
+        "bfsi-syn-062"
+      ],
+      "expected_terms": [
+        "287500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-143",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0062?",
+      "expected_doc_ids": [
+        "bfsi-syn-062"
+      ],
+      "expected_terms": [
+        "102%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-144",
+      "question": "Compare control BFSI-CTRL-0062 in banking with BFSI-CTRL-0063 and report the dual authorization threshold for BFSI-CTRL-0062.",
+      "expected_doc_ids": [
+        "bfsi-syn-062",
+        "bfsi-syn-063"
+      ],
+      "expected_terms": [
+        "300000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-145",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0063?",
+      "expected_doc_ids": [
+        "bfsi-syn-063"
+      ],
+      "expected_terms": [
+        "103%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-146",
+      "question": "Compare control BFSI-CTRL-0063 in banking with BFSI-CTRL-0064 and report the dual authorization threshold for BFSI-CTRL-0063.",
+      "expected_doc_ids": [
+        "bfsi-syn-063",
+        "bfsi-syn-064"
+      ],
+      "expected_terms": [
+        "312500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-147",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0064?",
+      "expected_doc_ids": [
+        "bfsi-syn-064"
+      ],
+      "expected_terms": [
+        "104%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-148",
+      "question": "Compare control BFSI-CTRL-0064 in payments with BFSI-CTRL-0065 and report the dual authorization threshold for BFSI-CTRL-0064.",
+      "expected_doc_ids": [
+        "bfsi-syn-064",
+        "bfsi-syn-065"
+      ],
+      "expected_terms": [
+        "325000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-149",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0065?",
+      "expected_doc_ids": [
+        "bfsi-syn-065"
+      ],
+      "expected_terms": [
+        "105%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-150",
+      "question": "Compare control BFSI-CTRL-0065 in payments with BFSI-CTRL-0066 and report the dual authorization threshold for BFSI-CTRL-0065.",
+      "expected_doc_ids": [
+        "bfsi-syn-065",
+        "bfsi-syn-066"
+      ],
+      "expected_terms": [
+        "337500"
+      ],
+      "category": "multi_hop",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-151",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0066?",
+      "expected_doc_ids": [
+        "bfsi-syn-066"
+      ],
+      "expected_terms": [
+        "106%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-152",
+      "question": "Compare control BFSI-CTRL-0066 in payments with BFSI-CTRL-0067 and report the dual authorization threshold for BFSI-CTRL-0066.",
+      "expected_doc_ids": [
+        "bfsi-syn-066",
+        "bfsi-syn-067"
+      ],
+      "expected_terms": [
+        "350000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-153",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0067?",
+      "expected_doc_ids": [
+        "bfsi-syn-067"
+      ],
+      "expected_terms": [
+        "107%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-154",
+      "question": "Compare control BFSI-CTRL-0067 in payments with BFSI-CTRL-0068 and report the dual authorization threshold for BFSI-CTRL-0067.",
+      "expected_doc_ids": [
+        "bfsi-syn-067",
+        "bfsi-syn-068"
+      ],
+      "expected_terms": [
+        "362500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-155",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0068?",
+      "expected_doc_ids": [
+        "bfsi-syn-068"
+      ],
+      "expected_terms": [
+        "108%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-156",
+      "question": "Compare control BFSI-CTRL-0068 in insurance with BFSI-CTRL-0069 and report the dual authorization threshold for BFSI-CTRL-0068.",
+      "expected_doc_ids": [
+        "bfsi-syn-068",
+        "bfsi-syn-069"
+      ],
+      "expected_terms": [
+        "375000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-157",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0069?",
+      "expected_doc_ids": [
+        "bfsi-syn-069"
+      ],
+      "expected_terms": [
+        "109%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-158",
+      "question": "Compare control BFSI-CTRL-0069 in insurance with BFSI-CTRL-0070 and report the dual authorization threshold for BFSI-CTRL-0069.",
+      "expected_doc_ids": [
+        "bfsi-syn-069",
+        "bfsi-syn-070"
+      ],
+      "expected_terms": [
+        "387500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-159",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0070?",
+      "expected_doc_ids": [
+        "bfsi-syn-070"
+      ],
+      "expected_terms": [
+        "110%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-160",
+      "question": "Compare control BFSI-CTRL-0070 in compliance with BFSI-CTRL-0071 and report the dual authorization threshold for BFSI-CTRL-0070.",
+      "expected_doc_ids": [
+        "bfsi-syn-070",
+        "bfsi-syn-071"
+      ],
+      "expected_terms": [
+        "400000"
+      ],
+      "category": "multi_hop",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-161",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0071?",
+      "expected_doc_ids": [
+        "bfsi-syn-071"
+      ],
+      "expected_terms": [
+        "111%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-162",
+      "question": "Compare control BFSI-CTRL-0071 in compliance with BFSI-CTRL-0072 and report the dual authorization threshold for BFSI-CTRL-0071.",
+      "expected_doc_ids": [
+        "bfsi-syn-071",
+        "bfsi-syn-072"
+      ],
+      "expected_terms": [
+        "412500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-163",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0072?",
+      "expected_doc_ids": [
+        "bfsi-syn-072"
+      ],
+      "expected_terms": [
+        "112%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-164",
+      "question": "Compare control BFSI-CTRL-0072 in compliance with BFSI-CTRL-0073 and report the dual authorization threshold for BFSI-CTRL-0072.",
+      "expected_doc_ids": [
+        "bfsi-syn-072",
+        "bfsi-syn-073"
+      ],
+      "expected_terms": [
+        "425000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-165",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0073?",
+      "expected_doc_ids": [
+        "bfsi-syn-073"
+      ],
+      "expected_terms": [
+        "113%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-166",
+      "question": "Compare control BFSI-CTRL-0073 in banking with BFSI-CTRL-0074 and report the dual authorization threshold for BFSI-CTRL-0073.",
+      "expected_doc_ids": [
+        "bfsi-syn-073",
+        "bfsi-syn-074"
+      ],
+      "expected_terms": [
+        "437500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-167",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0074?",
+      "expected_doc_ids": [
+        "bfsi-syn-074"
+      ],
+      "expected_terms": [
+        "114%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-168",
+      "question": "Compare control BFSI-CTRL-0074 in banking with BFSI-CTRL-0075 and report the dual authorization threshold for BFSI-CTRL-0074.",
+      "expected_doc_ids": [
+        "bfsi-syn-074",
+        "bfsi-syn-075"
+      ],
+      "expected_terms": [
+        "450000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-169",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0075?",
+      "expected_doc_ids": [
+        "bfsi-syn-075"
+      ],
+      "expected_terms": [
+        "90%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-170",
+      "question": "Compare control BFSI-CTRL-0075 in banking with BFSI-CTRL-0076 and report the dual authorization threshold for BFSI-CTRL-0075.",
+      "expected_doc_ids": [
+        "bfsi-syn-075",
+        "bfsi-syn-076"
+      ],
+      "expected_terms": [
+        "462500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-171",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0076?",
+      "expected_doc_ids": [
+        "bfsi-syn-076"
+      ],
+      "expected_terms": [
+        "91%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-172",
+      "question": "Compare control BFSI-CTRL-0076 in payments with BFSI-CTRL-0077 and report the dual authorization threshold for BFSI-CTRL-0076.",
+      "expected_doc_ids": [
+        "bfsi-syn-076",
+        "bfsi-syn-077"
+      ],
+      "expected_terms": [
+        "475000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-173",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0077?",
+      "expected_doc_ids": [
+        "bfsi-syn-077"
+      ],
+      "expected_terms": [
+        "92%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-174",
+      "question": "Compare control BFSI-CTRL-0077 in payments with BFSI-CTRL-0078 and report the dual authorization threshold for BFSI-CTRL-0077.",
+      "expected_doc_ids": [
+        "bfsi-syn-077",
+        "bfsi-syn-078"
+      ],
+      "expected_terms": [
+        "487500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-175",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0078?",
+      "expected_doc_ids": [
+        "bfsi-syn-078"
+      ],
+      "expected_terms": [
+        "93%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-176",
+      "question": "Compare control BFSI-CTRL-0078 in payments with BFSI-CTRL-0079 and report the dual authorization threshold for BFSI-CTRL-0078.",
+      "expected_doc_ids": [
+        "bfsi-syn-078",
+        "bfsi-syn-079"
+      ],
+      "expected_terms": [
+        "500000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-177",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0079?",
+      "expected_doc_ids": [
+        "bfsi-syn-079"
+      ],
+      "expected_terms": [
+        "94%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-178",
+      "question": "Compare control BFSI-CTRL-0079 in payments with BFSI-CTRL-0080 and report the dual authorization threshold for BFSI-CTRL-0079.",
+      "expected_doc_ids": [
+        "bfsi-syn-079",
+        "bfsi-syn-080"
+      ],
+      "expected_terms": [
+        "512500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-179",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0080?",
+      "expected_doc_ids": [
+        "bfsi-syn-080"
+      ],
+      "expected_terms": [
+        "95%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-180",
+      "question": "Compare control BFSI-CTRL-0080 in insurance with BFSI-CTRL-0081 and report the dual authorization threshold for BFSI-CTRL-0080.",
+      "expected_doc_ids": [
+        "bfsi-syn-080",
+        "bfsi-syn-081"
+      ],
+      "expected_terms": [
+        "25000"
+      ],
+      "category": "multi_hop",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-181",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0081?",
+      "expected_doc_ids": [
+        "bfsi-syn-081"
+      ],
+      "expected_terms": [
+        "96%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-182",
+      "question": "Compare control BFSI-CTRL-0081 in insurance with BFSI-CTRL-0082 and report the dual authorization threshold for BFSI-CTRL-0081.",
+      "expected_doc_ids": [
+        "bfsi-syn-081",
+        "bfsi-syn-082"
+      ],
+      "expected_terms": [
+        "37500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-183",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0082?",
+      "expected_doc_ids": [
+        "bfsi-syn-082"
+      ],
+      "expected_terms": [
+        "97%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-184",
+      "question": "Compare control BFSI-CTRL-0082 in compliance with BFSI-CTRL-0083 and report the dual authorization threshold for BFSI-CTRL-0082.",
+      "expected_doc_ids": [
+        "bfsi-syn-082",
+        "bfsi-syn-083"
+      ],
+      "expected_terms": [
+        "50000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-185",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0083?",
+      "expected_doc_ids": [
+        "bfsi-syn-083"
+      ],
+      "expected_terms": [
+        "98%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-186",
+      "question": "Compare control BFSI-CTRL-0083 in compliance with BFSI-CTRL-0084 and report the dual authorization threshold for BFSI-CTRL-0083.",
+      "expected_doc_ids": [
+        "bfsi-syn-083",
+        "bfsi-syn-084"
+      ],
+      "expected_terms": [
+        "62500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-187",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0084?",
+      "expected_doc_ids": [
+        "bfsi-syn-084"
+      ],
+      "expected_terms": [
+        "99%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-188",
+      "question": "Compare control BFSI-CTRL-0084 in compliance with BFSI-CTRL-0085 and report the dual authorization threshold for BFSI-CTRL-0084.",
+      "expected_doc_ids": [
+        "bfsi-syn-084",
+        "bfsi-syn-085"
+      ],
+      "expected_terms": [
+        "75000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-189",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0085?",
+      "expected_doc_ids": [
+        "bfsi-syn-085"
+      ],
+      "expected_terms": [
+        "100%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-190",
+      "question": "Compare control BFSI-CTRL-0085 in banking with BFSI-CTRL-0086 and report the dual authorization threshold for BFSI-CTRL-0085.",
+      "expected_doc_ids": [
+        "bfsi-syn-085",
+        "bfsi-syn-086"
+      ],
+      "expected_terms": [
+        "87500"
+      ],
+      "category": "multi_hop",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-191",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0086?",
+      "expected_doc_ids": [
+        "bfsi-syn-086"
+      ],
+      "expected_terms": [
+        "101%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-192",
+      "question": "Compare control BFSI-CTRL-0086 in banking with BFSI-CTRL-0087 and report the dual authorization threshold for BFSI-CTRL-0086.",
+      "expected_doc_ids": [
+        "bfsi-syn-086",
+        "bfsi-syn-087"
+      ],
+      "expected_terms": [
+        "100000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-193",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0087?",
+      "expected_doc_ids": [
+        "bfsi-syn-087"
+      ],
+      "expected_terms": [
+        "102%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-194",
+      "question": "Compare control BFSI-CTRL-0087 in banking with BFSI-CTRL-0088 and report the dual authorization threshold for BFSI-CTRL-0087.",
+      "expected_doc_ids": [
+        "bfsi-syn-087",
+        "bfsi-syn-088"
+      ],
+      "expected_terms": [
+        "112500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-195",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0088?",
+      "expected_doc_ids": [
+        "bfsi-syn-088"
+      ],
+      "expected_terms": [
+        "103%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-196",
+      "question": "Compare control BFSI-CTRL-0088 in payments with BFSI-CTRL-0089 and report the dual authorization threshold for BFSI-CTRL-0088.",
+      "expected_doc_ids": [
+        "bfsi-syn-088",
+        "bfsi-syn-089"
+      ],
+      "expected_terms": [
+        "125000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-197",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0089?",
+      "expected_doc_ids": [
+        "bfsi-syn-089"
+      ],
+      "expected_terms": [
+        "104%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-198",
+      "question": "Compare control BFSI-CTRL-0089 in payments with BFSI-CTRL-0090 and report the dual authorization threshold for BFSI-CTRL-0089.",
+      "expected_doc_ids": [
+        "bfsi-syn-089",
+        "bfsi-syn-090"
+      ],
+      "expected_terms": [
+        "137500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-199",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0090?",
+      "expected_doc_ids": [
+        "bfsi-syn-090"
+      ],
+      "expected_terms": [
+        "105%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-200",
+      "question": "Compare control BFSI-CTRL-0090 in payments with BFSI-CTRL-0091 and report the dual authorization threshold for BFSI-CTRL-0090.",
+      "expected_doc_ids": [
+        "bfsi-syn-090",
+        "bfsi-syn-091"
+      ],
+      "expected_terms": [
+        "150000"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-201",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0091?",
+      "expected_doc_ids": [
+        "bfsi-syn-091"
+      ],
+      "expected_terms": [
+        "106%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-202",
+      "question": "Compare control BFSI-CTRL-0091 in payments with BFSI-CTRL-0092 and report the dual authorization threshold for BFSI-CTRL-0091.",
+      "expected_doc_ids": [
+        "bfsi-syn-091",
+        "bfsi-syn-092"
+      ],
+      "expected_terms": [
+        "162500"
+      ],
+      "category": "multi_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-203",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0092?",
+      "expected_doc_ids": [
+        "bfsi-syn-092"
+      ],
+      "expected_terms": [
+        "107%",
+        "10 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-204",
+      "question": "Compare control BFSI-CTRL-0092 in insurance with BFSI-CTRL-0093 and report the dual authorization threshold for BFSI-CTRL-0092.",
+      "expected_doc_ids": [
+        "bfsi-syn-092",
+        "bfsi-syn-093"
+      ],
+      "expected_terms": [
+        "175000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-205",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0093?",
+      "expected_doc_ids": [
+        "bfsi-syn-093"
+      ],
+      "expected_terms": [
+        "108%",
+        "14 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-206",
+      "question": "Compare control BFSI-CTRL-0093 in insurance with BFSI-CTRL-0094 and report the dual authorization threshold for BFSI-CTRL-0093.",
+      "expected_doc_ids": [
+        "bfsi-syn-093",
+        "bfsi-syn-094"
+      ],
+      "expected_terms": [
+        "187500"
+      ],
+      "category": "table",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-207",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0094?",
+      "expected_doc_ids": [
+        "bfsi-syn-094"
+      ],
+      "expected_terms": [
+        "109%",
+        "18 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-208",
+      "question": "Compare control BFSI-CTRL-0094 in compliance with BFSI-CTRL-0095 and report the dual authorization threshold for BFSI-CTRL-0094.",
+      "expected_doc_ids": [
+        "bfsi-syn-094",
+        "bfsi-syn-095"
+      ],
+      "expected_terms": [
+        "200000"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-209",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0095?",
+      "expected_doc_ids": [
+        "bfsi-syn-095"
+      ],
+      "expected_terms": [
+        "110%",
+        "2 hours"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-210",
+      "question": "Compare control BFSI-CTRL-0095 in compliance with BFSI-CTRL-0096 and report the dual authorization threshold for BFSI-CTRL-0095.",
+      "expected_doc_ids": [
+        "bfsi-syn-095",
+        "bfsi-syn-096"
+      ],
+      "expected_terms": [
+        "212500"
+      ],
+      "category": "multi_hop",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-211",
+      "question": "What is the target compliance rate and escalation SLA for control BFSI-CTRL-0096?",
+      "expected_doc_ids": [
+        "bfsi-syn-096"
+      ],
+      "expected_terms": [
+        "111%",
+        "6 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-212",
+      "question": "What dual authorization USD threshold applies under BFSI-CTRL-0096?",
+      "expected_doc_ids": [
+        "bfsi-syn-096"
+      ],
+      "expected_terms": [
+        "225000"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "rule_verified_synthetic"
+    },
+    {
+      "id": "Q-213",
+      "question": "Which policy documents mandate Federal Reserve or OCC reporting relationships?",
+      "expected_doc_ids": [
+        "bfsi-basel-lcr-v1",
+        "bfsi-basel-lcr-v2"
+      ],
+      "expected_terms": [
+        "Federal Reserve"
+      ],
+      "category": "multi_hop",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-214",
+      "question": "Summarize the relationship between Basel III, LCR, and CET1 controls.",
+      "expected_doc_ids": [
+        "bfsi-basel-lcr-v2",
+        "bfsi-cet1-capital-01"
+      ],
+      "expected_terms": [
+        "Basel III",
+        "CET1"
+      ],
+      "category": "multi_hop",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-215",
+      "question": "In section 2 of the PCI-DSS v4.0 document, what is the GDPR breach notification window?",
+      "expected_doc_ids": [
+        "bfsi-pci-dss-v4"
+      ],
+      "expected_terms": [
+        "72 hours"
+      ],
+      "category": "single_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-216",
+      "question": "How many years must SOX and claims audit evidence be retained?",
+      "expected_doc_ids": [
+        "bfsi-cet1-capital-01",
+        "bfsi-insurance-claims-01"
+      ],
+      "expected_terms": [
+        "7 years"
+      ],
+      "category": "multi_doc",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-217",
+      "question": "What is the quarterly regulatory fine for late satellite licensing in Antarctica?",
+      "expected_doc_ids": [],
+      "expected_terms": [],
+      "category": "unanswerable",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": true,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-218",
+      "question": "Explain how Level 1 HQLA minimum share changed between LCR v1 and LCR v2.",
+      "expected_doc_ids": [
+        "bfsi-basel-lcr-v1",
+        "bfsi-basel-lcr-v2"
+      ],
+      "expected_terms": [
+        "60%",
+        "65%"
+      ],
+      "category": "version_comparison",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-219",
+      "question": "What is the table value for MT940 end-of-day statement STP target?",
+      "expected_doc_ids": [
+        "bfsi-swift-iso20022-table"
+      ],
+      "expected_terms": [
+        "99.6%"
+      ],
+      "category": "table",
+      "split": "held_out",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    },
+    {
+      "id": "Q-220",
+      "question": "What review cadence applies to the Enterprise AI and LLM Model Risk Governance Standard?",
+      "expected_doc_ids": [
+        "bfsi-ai-model-risk"
+      ],
+      "expected_terms": [
+        "semi-annually"
+      ],
+      "category": "single_doc",
+      "split": "dev",
+      "caller_role": "admin",
+      "unanswerable": false,
+      "label_origin": "hand_authored_anchored"
+    }
+  ]
+}

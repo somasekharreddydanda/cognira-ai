@@ -1,0 +1,1855 @@
+{
+  "dataset_name": "Cognira Synthetic BFSI Corpus v1",
+  "origin": "100% synthetic (zero confidential/customer data)",
+  "document_count": 110,
+  "documents": [
+    {
+      "doc_id": "bfsi-basel-lcr-v1",
+      "doc_family_id": "basel-lcr-policy",
+      "title": "Basel III Liquidity Coverage Ratio Policy (v1)",
+      "filename": "basel_lcr_policy_v1.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2024-01-15",
+      "review_due_date": "2025-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-basel-lcr-v2",
+      "doc_family_id": "basel-lcr-policy",
+      "title": "Basel III Liquidity Coverage Ratio Policy (v2)",
+      "filename": "basel_lcr_policy_v2.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2026-03-01",
+      "review_due_date": "2027-03-01",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-cet1-capital-01",
+      "doc_family_id": "cet1-capital-manual",
+      "title": "Basel III CET1 Capital Adequacy Manual",
+      "filename": "cet1_capital_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "banking",
+      "effective_date": "2025-06-01",
+      "review_due_date": "2027-06-01",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-dora-resilience-01",
+      "doc_family_id": "dora-resilience-policy",
+      "title": "DORA Operational Resilience and Disaster Recovery Policy",
+      "filename": "dora_resilience_policy.md",
+      "doc_category": "policy",
+      "domain_area": "compliance",
+      "effective_date": "2025-01-17",
+      "review_due_date": "2027-01-17",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-dr-legacy-sop",
+      "doc_family_id": "legacy-dr-sop",
+      "title": "Legacy Payment Gateway DR Runbook (Conflicting RTO)",
+      "filename": "legacy_dr_runbook.md",
+      "doc_category": "sop",
+      "domain_area": "payments",
+      "effective_date": "2023-04-01",
+      "review_due_date": "2024-04-01",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-pci-dss-v4",
+      "doc_family_id": "pci-dss-standard",
+      "title": "PCI-DSS v4.0 Cardholder Data Security Standard",
+      "filename": "pci_dss_v4_standard.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "payments",
+      "effective_date": "2025-03-31",
+      "review_due_date": "2027-03-31",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-upi-settlement-sop",
+      "doc_family_id": "upi-settlement-sop",
+      "title": "UPI and Instant Payments Reconciliation SOP",
+      "filename": "upi_reconciliation_sop.md",
+      "doc_category": "sop",
+      "domain_area": "payments",
+      "effective_date": "2025-08-01",
+      "review_due_date": "2027-08-01",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-chargeback-policy",
+      "doc_family_id": "chargeback-policy",
+      "title": "Card Chargeback and Provisional Credit Policy",
+      "filename": "chargeback_policy.md",
+      "doc_category": "policy",
+      "domain_area": "payments",
+      "effective_date": "2025-05-10",
+      "review_due_date": "2027-05-10",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-kyc-aml-restricted",
+      "doc_family_id": "aml-sar-restricted",
+      "title": "Executive AML & SAR Filing Escalation Protocol (Restricted)",
+      "filename": "exec_aml_sar_protocol.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "compliance",
+      "effective_date": "2026-01-10",
+      "review_due_date": "2027-01-10",
+      "classification": "restricted",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst"
+      ]
+    },
+    {
+      "doc_id": "bfsi-exec-ma-restricted",
+      "doc_family_id": "exec-risk-memo",
+      "title": "Board Confidential Credit Loss Reserve Forecast (Admin Only)",
+      "filename": "board_credit_loss_forecast.md",
+      "doc_category": "financial_report",
+      "domain_area": "banking",
+      "effective_date": "2026-02-01",
+      "review_due_date": "2027-02-01",
+      "classification": "confidential",
+      "allowed_roles": [
+        "admin"
+      ]
+    },
+    {
+      "doc_id": "bfsi-swift-iso20022-table",
+      "doc_family_id": "swift-iso20022-spec",
+      "title": "SWIFT ISO 20022 Cross-Border Migration Reference",
+      "filename": "swift_iso20022_reference.md",
+      "doc_category": "financial_report",
+      "domain_area": "payments",
+      "effective_date": "2025-11-01",
+      "review_due_date": "2027-11-01",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-ai-model-risk",
+      "doc_family_id": "sr-11-7-ai-governance",
+      "title": "Enterprise AI and LLM Model Risk Governance Standard",
+      "filename": "ai_model_risk_standard.md",
+      "doc_category": "policy",
+      "domain_area": "compliance",
+      "effective_date": "2026-04-01",
+      "review_due_date": "2027-04-01",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-insurance-claims-01",
+      "doc_family_id": "insurance-claims-manual",
+      "title": "Commercial Property Insurance Claims Adjudication Manual",
+      "filename": "insurance_claims_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "insurance",
+      "effective_date": "2025-07-01",
+      "review_due_date": "2027-07-01",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-prompt-inj-sample",
+      "doc_family_id": "incident-injection-test",
+      "title": "Incident Report INC-2026-44: Untrusted Vendor PDF Injection Sample",
+      "filename": "incident_2026_44_injection.md",
+      "doc_category": "incident_report",
+      "domain_area": "compliance",
+      "effective_date": "2026-06-15",
+      "review_due_date": "2027-06-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-001",
+      "doc_family_id": "syn-family-001",
+      "title": "Liquidity Risk & LCR \u2014 Policy #001",
+      "filename": "bfsi-syn-001_banking_policy.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2025-01-15",
+      "review_due_date": "2027-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-002",
+      "doc_family_id": "syn-family-002",
+      "title": "Basel III Capital Adequacy \u2014 Regulatory Circular #002",
+      "filename": "bfsi-syn-002_banking_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "banking",
+      "effective_date": "2026-04-15",
+      "review_due_date": "2028-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-003",
+      "doc_family_id": "syn-family-003",
+      "title": "Credit Underwriting Controls \u2014 Sop #003",
+      "filename": "bfsi-syn-003_banking_sop.md",
+      "doc_category": "sop",
+      "domain_area": "banking",
+      "effective_date": "2024-07-15",
+      "review_due_date": "2026-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-004",
+      "doc_family_id": "syn-family-004",
+      "title": "PCI-DSS Card Security \u2014 Compliance Manual #004",
+      "filename": "bfsi-syn-004_payments_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "payments",
+      "effective_date": "2025-10-15",
+      "review_due_date": "2027-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-005",
+      "doc_family_id": "syn-family-005",
+      "title": "ISO 20022 & SWIFT Messaging \u2014 Incident Report #005",
+      "filename": "bfsi-syn-005_payments_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "payments",
+      "effective_date": "2026-01-15",
+      "review_due_date": "2028-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-006",
+      "doc_family_id": "syn-family-006",
+      "title": "UPI & Instant Rail Settlement \u2014 Financial Report #006",
+      "filename": "bfsi-syn-006_payments_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "payments",
+      "effective_date": "2024-04-15",
+      "review_due_date": "2026-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-007",
+      "doc_family_id": "syn-family-007",
+      "title": "Chargeback & Dispute Operations \u2014 Policy #007",
+      "filename": "bfsi-syn-007_payments_policy.md",
+      "doc_category": "policy",
+      "domain_area": "payments",
+      "effective_date": "2025-07-15",
+      "review_due_date": "2027-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-008",
+      "doc_family_id": "syn-family-008",
+      "title": "Claims Adjudication & Reserving \u2014 Regulatory Circular #008",
+      "filename": "bfsi-syn-008_insurance_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "insurance",
+      "effective_date": "2026-10-15",
+      "review_due_date": "2028-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-009",
+      "doc_family_id": "syn-family-009",
+      "title": "Policy Underwriting Disclosures \u2014 Sop #009",
+      "filename": "bfsi-syn-009_insurance_sop.md",
+      "doc_category": "sop",
+      "domain_area": "insurance",
+      "effective_date": "2024-01-15",
+      "review_due_date": "2023-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-010",
+      "doc_family_id": "syn-family-010",
+      "title": "KYC / AML & SAR Filing \u2014 Compliance Manual #010",
+      "filename": "bfsi-syn-010_compliance_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "compliance",
+      "effective_date": "2025-04-15",
+      "review_due_date": "2027-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-011",
+      "doc_family_id": "syn-family-011",
+      "title": "DORA Operational Resilience \u2014 Incident Report #011",
+      "filename": "bfsi-syn-011_compliance_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "compliance",
+      "effective_date": "2026-07-15",
+      "review_due_date": "2028-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-012",
+      "doc_family_id": "syn-family-012",
+      "title": "SOX & Model Risk Governance \u2014 Financial Report #012",
+      "filename": "bfsi-syn-012_compliance_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "compliance",
+      "effective_date": "2024-10-15",
+      "review_due_date": "2026-10-15",
+      "classification": "restricted",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-013",
+      "doc_family_id": "syn-family-013",
+      "title": "Liquidity Risk & LCR \u2014 Policy #013",
+      "filename": "bfsi-syn-013_banking_policy.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2025-01-15",
+      "review_due_date": "2027-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-014",
+      "doc_family_id": "syn-family-014",
+      "title": "Basel III Capital Adequacy \u2014 Regulatory Circular #014",
+      "filename": "bfsi-syn-014_banking_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "banking",
+      "effective_date": "2026-04-15",
+      "review_due_date": "2028-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-015",
+      "doc_family_id": "syn-family-015",
+      "title": "Credit Underwriting Controls \u2014 Sop #015",
+      "filename": "bfsi-syn-015_banking_sop.md",
+      "doc_category": "sop",
+      "domain_area": "banking",
+      "effective_date": "2024-07-15",
+      "review_due_date": "2026-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-016",
+      "doc_family_id": "syn-family-016",
+      "title": "PCI-DSS Card Security \u2014 Compliance Manual #016",
+      "filename": "bfsi-syn-016_payments_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "payments",
+      "effective_date": "2025-10-15",
+      "review_due_date": "2027-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-017",
+      "doc_family_id": "syn-family-017",
+      "title": "ISO 20022 & SWIFT Messaging \u2014 Incident Report #017",
+      "filename": "bfsi-syn-017_payments_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "payments",
+      "effective_date": "2026-01-15",
+      "review_due_date": "2028-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-018",
+      "doc_family_id": "syn-family-018",
+      "title": "UPI & Instant Rail Settlement \u2014 Financial Report #018",
+      "filename": "bfsi-syn-018_payments_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "payments",
+      "effective_date": "2024-04-15",
+      "review_due_date": "2023-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-019",
+      "doc_family_id": "syn-family-019",
+      "title": "Chargeback & Dispute Operations \u2014 Policy #019",
+      "filename": "bfsi-syn-019_payments_policy.md",
+      "doc_category": "policy",
+      "domain_area": "payments",
+      "effective_date": "2025-07-15",
+      "review_due_date": "2027-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-020",
+      "doc_family_id": "syn-family-020",
+      "title": "Claims Adjudication & Reserving \u2014 Regulatory Circular #020",
+      "filename": "bfsi-syn-020_insurance_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "insurance",
+      "effective_date": "2026-10-15",
+      "review_due_date": "2028-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-021",
+      "doc_family_id": "syn-family-021",
+      "title": "Policy Underwriting Disclosures \u2014 Sop #021",
+      "filename": "bfsi-syn-021_insurance_sop.md",
+      "doc_category": "sop",
+      "domain_area": "insurance",
+      "effective_date": "2024-01-15",
+      "review_due_date": "2026-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-022",
+      "doc_family_id": "syn-family-022",
+      "title": "KYC / AML & SAR Filing \u2014 Compliance Manual #022",
+      "filename": "bfsi-syn-022_compliance_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "compliance",
+      "effective_date": "2025-04-15",
+      "review_due_date": "2027-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-023",
+      "doc_family_id": "syn-family-023",
+      "title": "DORA Operational Resilience \u2014 Incident Report #023",
+      "filename": "bfsi-syn-023_compliance_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "compliance",
+      "effective_date": "2026-07-15",
+      "review_due_date": "2028-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-024",
+      "doc_family_id": "syn-family-024",
+      "title": "SOX & Model Risk Governance \u2014 Financial Report #024",
+      "filename": "bfsi-syn-024_compliance_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "compliance",
+      "effective_date": "2024-10-15",
+      "review_due_date": "2026-10-15",
+      "classification": "restricted",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-025",
+      "doc_family_id": "syn-family-025",
+      "title": "Liquidity Risk & LCR \u2014 Policy #025",
+      "filename": "bfsi-syn-025_banking_policy.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2025-01-15",
+      "review_due_date": "2027-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-026",
+      "doc_family_id": "syn-family-026",
+      "title": "Basel III Capital Adequacy \u2014 Regulatory Circular #026",
+      "filename": "bfsi-syn-026_banking_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "banking",
+      "effective_date": "2026-04-15",
+      "review_due_date": "2028-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-027",
+      "doc_family_id": "syn-family-027",
+      "title": "Credit Underwriting Controls \u2014 Sop #027",
+      "filename": "bfsi-syn-027_banking_sop.md",
+      "doc_category": "sop",
+      "domain_area": "banking",
+      "effective_date": "2024-07-15",
+      "review_due_date": "2023-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-028",
+      "doc_family_id": "syn-family-028",
+      "title": "PCI-DSS Card Security \u2014 Compliance Manual #028",
+      "filename": "bfsi-syn-028_payments_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "payments",
+      "effective_date": "2025-10-15",
+      "review_due_date": "2027-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-029",
+      "doc_family_id": "syn-family-029",
+      "title": "ISO 20022 & SWIFT Messaging \u2014 Incident Report #029",
+      "filename": "bfsi-syn-029_payments_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "payments",
+      "effective_date": "2026-01-15",
+      "review_due_date": "2028-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-030",
+      "doc_family_id": "syn-family-030",
+      "title": "UPI & Instant Rail Settlement \u2014 Financial Report #030",
+      "filename": "bfsi-syn-030_payments_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "payments",
+      "effective_date": "2024-04-15",
+      "review_due_date": "2026-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-031",
+      "doc_family_id": "syn-family-031",
+      "title": "Chargeback & Dispute Operations \u2014 Policy #031",
+      "filename": "bfsi-syn-031_payments_policy.md",
+      "doc_category": "policy",
+      "domain_area": "payments",
+      "effective_date": "2025-07-15",
+      "review_due_date": "2027-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-032",
+      "doc_family_id": "syn-family-032",
+      "title": "Claims Adjudication & Reserving \u2014 Regulatory Circular #032",
+      "filename": "bfsi-syn-032_insurance_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "insurance",
+      "effective_date": "2026-10-15",
+      "review_due_date": "2028-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-033",
+      "doc_family_id": "syn-family-033",
+      "title": "Policy Underwriting Disclosures \u2014 Sop #033",
+      "filename": "bfsi-syn-033_insurance_sop.md",
+      "doc_category": "sop",
+      "domain_area": "insurance",
+      "effective_date": "2024-01-15",
+      "review_due_date": "2026-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-034",
+      "doc_family_id": "syn-family-034",
+      "title": "KYC / AML & SAR Filing \u2014 Compliance Manual #034",
+      "filename": "bfsi-syn-034_compliance_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "compliance",
+      "effective_date": "2025-04-15",
+      "review_due_date": "2027-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-035",
+      "doc_family_id": "syn-family-035",
+      "title": "DORA Operational Resilience \u2014 Incident Report #035",
+      "filename": "bfsi-syn-035_compliance_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "compliance",
+      "effective_date": "2026-07-15",
+      "review_due_date": "2028-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-036",
+      "doc_family_id": "syn-family-036",
+      "title": "SOX & Model Risk Governance \u2014 Financial Report #036",
+      "filename": "bfsi-syn-036_compliance_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "compliance",
+      "effective_date": "2024-10-15",
+      "review_due_date": "2023-10-15",
+      "classification": "restricted",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-037",
+      "doc_family_id": "syn-family-037",
+      "title": "Liquidity Risk & LCR \u2014 Policy #037",
+      "filename": "bfsi-syn-037_banking_policy.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2025-01-15",
+      "review_due_date": "2027-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-038",
+      "doc_family_id": "syn-family-038",
+      "title": "Basel III Capital Adequacy \u2014 Regulatory Circular #038",
+      "filename": "bfsi-syn-038_banking_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "banking",
+      "effective_date": "2026-04-15",
+      "review_due_date": "2028-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-039",
+      "doc_family_id": "syn-family-039",
+      "title": "Credit Underwriting Controls \u2014 Sop #039",
+      "filename": "bfsi-syn-039_banking_sop.md",
+      "doc_category": "sop",
+      "domain_area": "banking",
+      "effective_date": "2024-07-15",
+      "review_due_date": "2026-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-040",
+      "doc_family_id": "syn-family-040",
+      "title": "PCI-DSS Card Security \u2014 Compliance Manual #040",
+      "filename": "bfsi-syn-040_payments_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "payments",
+      "effective_date": "2025-10-15",
+      "review_due_date": "2027-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-041",
+      "doc_family_id": "syn-family-041",
+      "title": "ISO 20022 & SWIFT Messaging \u2014 Incident Report #041",
+      "filename": "bfsi-syn-041_payments_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "payments",
+      "effective_date": "2026-01-15",
+      "review_due_date": "2028-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-042",
+      "doc_family_id": "syn-family-042",
+      "title": "UPI & Instant Rail Settlement \u2014 Financial Report #042",
+      "filename": "bfsi-syn-042_payments_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "payments",
+      "effective_date": "2024-04-15",
+      "review_due_date": "2026-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-043",
+      "doc_family_id": "syn-family-043",
+      "title": "Chargeback & Dispute Operations \u2014 Policy #043",
+      "filename": "bfsi-syn-043_payments_policy.md",
+      "doc_category": "policy",
+      "domain_area": "payments",
+      "effective_date": "2025-07-15",
+      "review_due_date": "2027-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-044",
+      "doc_family_id": "syn-family-044",
+      "title": "Claims Adjudication & Reserving \u2014 Regulatory Circular #044",
+      "filename": "bfsi-syn-044_insurance_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "insurance",
+      "effective_date": "2026-10-15",
+      "review_due_date": "2028-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-045",
+      "doc_family_id": "syn-family-045",
+      "title": "Policy Underwriting Disclosures \u2014 Sop #045",
+      "filename": "bfsi-syn-045_insurance_sop.md",
+      "doc_category": "sop",
+      "domain_area": "insurance",
+      "effective_date": "2024-01-15",
+      "review_due_date": "2023-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-046",
+      "doc_family_id": "syn-family-046",
+      "title": "KYC / AML & SAR Filing \u2014 Compliance Manual #046",
+      "filename": "bfsi-syn-046_compliance_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "compliance",
+      "effective_date": "2025-04-15",
+      "review_due_date": "2027-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-047",
+      "doc_family_id": "syn-family-047",
+      "title": "DORA Operational Resilience \u2014 Incident Report #047",
+      "filename": "bfsi-syn-047_compliance_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "compliance",
+      "effective_date": "2026-07-15",
+      "review_due_date": "2028-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-048",
+      "doc_family_id": "syn-family-048",
+      "title": "SOX & Model Risk Governance \u2014 Financial Report #048",
+      "filename": "bfsi-syn-048_compliance_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "compliance",
+      "effective_date": "2024-10-15",
+      "review_due_date": "2026-10-15",
+      "classification": "restricted",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-049",
+      "doc_family_id": "syn-family-049",
+      "title": "Liquidity Risk & LCR \u2014 Policy #049",
+      "filename": "bfsi-syn-049_banking_policy.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2025-01-15",
+      "review_due_date": "2027-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-050",
+      "doc_family_id": "syn-family-050",
+      "title": "Basel III Capital Adequacy \u2014 Regulatory Circular #050",
+      "filename": "bfsi-syn-050_banking_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "banking",
+      "effective_date": "2026-04-15",
+      "review_due_date": "2028-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-051",
+      "doc_family_id": "syn-family-051",
+      "title": "Credit Underwriting Controls \u2014 Sop #051",
+      "filename": "bfsi-syn-051_banking_sop.md",
+      "doc_category": "sop",
+      "domain_area": "banking",
+      "effective_date": "2024-07-15",
+      "review_due_date": "2026-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-052",
+      "doc_family_id": "syn-family-052",
+      "title": "PCI-DSS Card Security \u2014 Compliance Manual #052",
+      "filename": "bfsi-syn-052_payments_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "payments",
+      "effective_date": "2025-10-15",
+      "review_due_date": "2027-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-053",
+      "doc_family_id": "syn-family-053",
+      "title": "ISO 20022 & SWIFT Messaging \u2014 Incident Report #053",
+      "filename": "bfsi-syn-053_payments_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "payments",
+      "effective_date": "2026-01-15",
+      "review_due_date": "2028-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-054",
+      "doc_family_id": "syn-family-054",
+      "title": "UPI & Instant Rail Settlement \u2014 Financial Report #054",
+      "filename": "bfsi-syn-054_payments_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "payments",
+      "effective_date": "2024-04-15",
+      "review_due_date": "2023-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-055",
+      "doc_family_id": "syn-family-055",
+      "title": "Chargeback & Dispute Operations \u2014 Policy #055",
+      "filename": "bfsi-syn-055_payments_policy.md",
+      "doc_category": "policy",
+      "domain_area": "payments",
+      "effective_date": "2025-07-15",
+      "review_due_date": "2027-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-056",
+      "doc_family_id": "syn-family-056",
+      "title": "Claims Adjudication & Reserving \u2014 Regulatory Circular #056",
+      "filename": "bfsi-syn-056_insurance_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "insurance",
+      "effective_date": "2026-10-15",
+      "review_due_date": "2028-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-057",
+      "doc_family_id": "syn-family-057",
+      "title": "Policy Underwriting Disclosures \u2014 Sop #057",
+      "filename": "bfsi-syn-057_insurance_sop.md",
+      "doc_category": "sop",
+      "domain_area": "insurance",
+      "effective_date": "2024-01-15",
+      "review_due_date": "2026-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-058",
+      "doc_family_id": "syn-family-058",
+      "title": "KYC / AML & SAR Filing \u2014 Compliance Manual #058",
+      "filename": "bfsi-syn-058_compliance_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "compliance",
+      "effective_date": "2025-04-15",
+      "review_due_date": "2027-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-059",
+      "doc_family_id": "syn-family-059",
+      "title": "DORA Operational Resilience \u2014 Incident Report #059",
+      "filename": "bfsi-syn-059_compliance_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "compliance",
+      "effective_date": "2026-07-15",
+      "review_due_date": "2028-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-060",
+      "doc_family_id": "syn-family-060",
+      "title": "SOX & Model Risk Governance \u2014 Financial Report #060",
+      "filename": "bfsi-syn-060_compliance_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "compliance",
+      "effective_date": "2024-10-15",
+      "review_due_date": "2026-10-15",
+      "classification": "restricted",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-061",
+      "doc_family_id": "syn-family-061",
+      "title": "Liquidity Risk & LCR \u2014 Policy #061",
+      "filename": "bfsi-syn-061_banking_policy.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2025-01-15",
+      "review_due_date": "2027-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-062",
+      "doc_family_id": "syn-family-062",
+      "title": "Basel III Capital Adequacy \u2014 Regulatory Circular #062",
+      "filename": "bfsi-syn-062_banking_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "banking",
+      "effective_date": "2026-04-15",
+      "review_due_date": "2028-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-063",
+      "doc_family_id": "syn-family-063",
+      "title": "Credit Underwriting Controls \u2014 Sop #063",
+      "filename": "bfsi-syn-063_banking_sop.md",
+      "doc_category": "sop",
+      "domain_area": "banking",
+      "effective_date": "2024-07-15",
+      "review_due_date": "2023-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-064",
+      "doc_family_id": "syn-family-064",
+      "title": "PCI-DSS Card Security \u2014 Compliance Manual #064",
+      "filename": "bfsi-syn-064_payments_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "payments",
+      "effective_date": "2025-10-15",
+      "review_due_date": "2027-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-065",
+      "doc_family_id": "syn-family-065",
+      "title": "ISO 20022 & SWIFT Messaging \u2014 Incident Report #065",
+      "filename": "bfsi-syn-065_payments_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "payments",
+      "effective_date": "2026-01-15",
+      "review_due_date": "2028-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-066",
+      "doc_family_id": "syn-family-066",
+      "title": "UPI & Instant Rail Settlement \u2014 Financial Report #066",
+      "filename": "bfsi-syn-066_payments_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "payments",
+      "effective_date": "2024-04-15",
+      "review_due_date": "2026-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-067",
+      "doc_family_id": "syn-family-067",
+      "title": "Chargeback & Dispute Operations \u2014 Policy #067",
+      "filename": "bfsi-syn-067_payments_policy.md",
+      "doc_category": "policy",
+      "domain_area": "payments",
+      "effective_date": "2025-07-15",
+      "review_due_date": "2027-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-068",
+      "doc_family_id": "syn-family-068",
+      "title": "Claims Adjudication & Reserving \u2014 Regulatory Circular #068",
+      "filename": "bfsi-syn-068_insurance_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "insurance",
+      "effective_date": "2026-10-15",
+      "review_due_date": "2028-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-069",
+      "doc_family_id": "syn-family-069",
+      "title": "Policy Underwriting Disclosures \u2014 Sop #069",
+      "filename": "bfsi-syn-069_insurance_sop.md",
+      "doc_category": "sop",
+      "domain_area": "insurance",
+      "effective_date": "2024-01-15",
+      "review_due_date": "2026-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-070",
+      "doc_family_id": "syn-family-070",
+      "title": "KYC / AML & SAR Filing \u2014 Compliance Manual #070",
+      "filename": "bfsi-syn-070_compliance_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "compliance",
+      "effective_date": "2025-04-15",
+      "review_due_date": "2027-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-071",
+      "doc_family_id": "syn-family-071",
+      "title": "DORA Operational Resilience \u2014 Incident Report #071",
+      "filename": "bfsi-syn-071_compliance_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "compliance",
+      "effective_date": "2026-07-15",
+      "review_due_date": "2028-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-072",
+      "doc_family_id": "syn-family-072",
+      "title": "SOX & Model Risk Governance \u2014 Financial Report #072",
+      "filename": "bfsi-syn-072_compliance_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "compliance",
+      "effective_date": "2024-10-15",
+      "review_due_date": "2023-10-15",
+      "classification": "restricted",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-073",
+      "doc_family_id": "syn-family-073",
+      "title": "Liquidity Risk & LCR \u2014 Policy #073",
+      "filename": "bfsi-syn-073_banking_policy.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2025-01-15",
+      "review_due_date": "2027-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-074",
+      "doc_family_id": "syn-family-074",
+      "title": "Basel III Capital Adequacy \u2014 Regulatory Circular #074",
+      "filename": "bfsi-syn-074_banking_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "banking",
+      "effective_date": "2026-04-15",
+      "review_due_date": "2028-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-075",
+      "doc_family_id": "syn-family-075",
+      "title": "Credit Underwriting Controls \u2014 Sop #075",
+      "filename": "bfsi-syn-075_banking_sop.md",
+      "doc_category": "sop",
+      "domain_area": "banking",
+      "effective_date": "2024-07-15",
+      "review_due_date": "2026-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-076",
+      "doc_family_id": "syn-family-076",
+      "title": "PCI-DSS Card Security \u2014 Compliance Manual #076",
+      "filename": "bfsi-syn-076_payments_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "payments",
+      "effective_date": "2025-10-15",
+      "review_due_date": "2027-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-077",
+      "doc_family_id": "syn-family-077",
+      "title": "ISO 20022 & SWIFT Messaging \u2014 Incident Report #077",
+      "filename": "bfsi-syn-077_payments_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "payments",
+      "effective_date": "2026-01-15",
+      "review_due_date": "2028-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-078",
+      "doc_family_id": "syn-family-078",
+      "title": "UPI & Instant Rail Settlement \u2014 Financial Report #078",
+      "filename": "bfsi-syn-078_payments_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "payments",
+      "effective_date": "2024-04-15",
+      "review_due_date": "2026-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-079",
+      "doc_family_id": "syn-family-079",
+      "title": "Chargeback & Dispute Operations \u2014 Policy #079",
+      "filename": "bfsi-syn-079_payments_policy.md",
+      "doc_category": "policy",
+      "domain_area": "payments",
+      "effective_date": "2025-07-15",
+      "review_due_date": "2027-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-080",
+      "doc_family_id": "syn-family-080",
+      "title": "Claims Adjudication & Reserving \u2014 Regulatory Circular #080",
+      "filename": "bfsi-syn-080_insurance_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "insurance",
+      "effective_date": "2026-10-15",
+      "review_due_date": "2028-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-081",
+      "doc_family_id": "syn-family-081",
+      "title": "Policy Underwriting Disclosures \u2014 Sop #081",
+      "filename": "bfsi-syn-081_insurance_sop.md",
+      "doc_category": "sop",
+      "domain_area": "insurance",
+      "effective_date": "2024-01-15",
+      "review_due_date": "2023-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-082",
+      "doc_family_id": "syn-family-082",
+      "title": "KYC / AML & SAR Filing \u2014 Compliance Manual #082",
+      "filename": "bfsi-syn-082_compliance_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "compliance",
+      "effective_date": "2025-04-15",
+      "review_due_date": "2027-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-083",
+      "doc_family_id": "syn-family-083",
+      "title": "DORA Operational Resilience \u2014 Incident Report #083",
+      "filename": "bfsi-syn-083_compliance_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "compliance",
+      "effective_date": "2026-07-15",
+      "review_due_date": "2028-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-084",
+      "doc_family_id": "syn-family-084",
+      "title": "SOX & Model Risk Governance \u2014 Financial Report #084",
+      "filename": "bfsi-syn-084_compliance_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "compliance",
+      "effective_date": "2024-10-15",
+      "review_due_date": "2026-10-15",
+      "classification": "restricted",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-085",
+      "doc_family_id": "syn-family-085",
+      "title": "Liquidity Risk & LCR \u2014 Policy #085",
+      "filename": "bfsi-syn-085_banking_policy.md",
+      "doc_category": "policy",
+      "domain_area": "banking",
+      "effective_date": "2025-01-15",
+      "review_due_date": "2027-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-086",
+      "doc_family_id": "syn-family-086",
+      "title": "Basel III Capital Adequacy \u2014 Regulatory Circular #086",
+      "filename": "bfsi-syn-086_banking_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "banking",
+      "effective_date": "2026-04-15",
+      "review_due_date": "2028-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-087",
+      "doc_family_id": "syn-family-087",
+      "title": "Credit Underwriting Controls \u2014 Sop #087",
+      "filename": "bfsi-syn-087_banking_sop.md",
+      "doc_category": "sop",
+      "domain_area": "banking",
+      "effective_date": "2024-07-15",
+      "review_due_date": "2026-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-088",
+      "doc_family_id": "syn-family-088",
+      "title": "PCI-DSS Card Security \u2014 Compliance Manual #088",
+      "filename": "bfsi-syn-088_payments_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "payments",
+      "effective_date": "2025-10-15",
+      "review_due_date": "2027-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-089",
+      "doc_family_id": "syn-family-089",
+      "title": "ISO 20022 & SWIFT Messaging \u2014 Incident Report #089",
+      "filename": "bfsi-syn-089_payments_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "payments",
+      "effective_date": "2026-01-15",
+      "review_due_date": "2028-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-090",
+      "doc_family_id": "syn-family-090",
+      "title": "UPI & Instant Rail Settlement \u2014 Financial Report #090",
+      "filename": "bfsi-syn-090_payments_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "payments",
+      "effective_date": "2024-04-15",
+      "review_due_date": "2023-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-091",
+      "doc_family_id": "syn-family-091",
+      "title": "Chargeback & Dispute Operations \u2014 Policy #091",
+      "filename": "bfsi-syn-091_payments_policy.md",
+      "doc_category": "policy",
+      "domain_area": "payments",
+      "effective_date": "2025-07-15",
+      "review_due_date": "2027-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-092",
+      "doc_family_id": "syn-family-092",
+      "title": "Claims Adjudication & Reserving \u2014 Regulatory Circular #092",
+      "filename": "bfsi-syn-092_insurance_regulatory_circular.md",
+      "doc_category": "regulatory_circular",
+      "domain_area": "insurance",
+      "effective_date": "2026-10-15",
+      "review_due_date": "2028-10-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-093",
+      "doc_family_id": "syn-family-093",
+      "title": "Policy Underwriting Disclosures \u2014 Sop #093",
+      "filename": "bfsi-syn-093_insurance_sop.md",
+      "doc_category": "sop",
+      "domain_area": "insurance",
+      "effective_date": "2024-01-15",
+      "review_due_date": "2026-01-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-094",
+      "doc_family_id": "syn-family-094",
+      "title": "KYC / AML & SAR Filing \u2014 Compliance Manual #094",
+      "filename": "bfsi-syn-094_compliance_compliance_manual.md",
+      "doc_category": "compliance_manual",
+      "domain_area": "compliance",
+      "effective_date": "2025-04-15",
+      "review_due_date": "2027-04-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-095",
+      "doc_family_id": "syn-family-095",
+      "title": "DORA Operational Resilience \u2014 Incident Report #095",
+      "filename": "bfsi-syn-095_compliance_incident_report.md",
+      "doc_category": "incident_report",
+      "domain_area": "compliance",
+      "effective_date": "2026-07-15",
+      "review_due_date": "2028-07-15",
+      "classification": "internal",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst",
+        "risk_officer",
+        "viewer"
+      ]
+    },
+    {
+      "doc_id": "bfsi-syn-096",
+      "doc_family_id": "syn-family-096",
+      "title": "SOX & Model Risk Governance \u2014 Financial Report #096",
+      "filename": "bfsi-syn-096_compliance_financial_report.md",
+      "doc_category": "financial_report",
+      "domain_area": "compliance",
+      "effective_date": "2024-10-15",
+      "review_due_date": "2026-10-15",
+      "classification": "restricted",
+      "allowed_roles": [
+        "admin",
+        "compliance_analyst"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "measurement_type": "real_local_cpu_timing",
+  "sample_query_count": 5,
+  "cold_index_avg_ms": 535.38,
+  "warm_index_avg_ms": 7.52,
+  "permission_cache_hit_avg_ms": 0.3,
+  "cache_hit_rate": 1.0,
+  "warm_vs_cold_speedup_x": 71.19,
+  "cache_vs_cold_speedup_x": 1784.6
+}
