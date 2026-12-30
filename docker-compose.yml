@@ -1,0 +1,55 @@
+# Cognira AI Docker Compose (Lightweight default + optional enterprise profile)
+# Note: Statically authored reference configuration (not runtime-executed on host without Docker).
+services:
+  cognira-api:
+    build:
+      context: .
+      dockerfile: infrastructure/Dockerfile
+    container_name: cognira-api
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env.example
+    environment:
+      COGNIRA_ENV: local
+      COGNIRA_HOST: 0.0.0.0
+      COGNIRA_PORT: 8080
+      COGNIRA_DATA_DIR: /app/data
+    volumes:
+      - cognira_data:/app/data
+    restart: unless-stopped
+
+  # Optional enterprise backing services (run with: docker compose --profile enterprise up)
+  postgres:
+    image: pgvector/pgvector:pg16
+    profiles: ["enterprise"]
+    environment:
+      POSTGRES_DB: cognira
+      POSTGRES_USER: cognira
+      POSTGRES_PASSWORD: change_me_local_only
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+  neo4j:
+    image: neo4j:5-community
+    profiles: ["enterprise"]
+    environment:
+      NEO4J_AUTH: neo4j/change_me_local_only
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    volumes:
+      - neo4j_data:/data
+
+  redis:
+    image: redis:7-alpine
+    profiles: ["enterprise"]
+    ports:
+      - "6379:6379"
+
+volumes:
+  cognira_data:
+  pg_data:
+  neo4j_data:
